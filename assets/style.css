@@ -65,3 +65,14 @@ footer p { margin: 4px 0; }
 @media (prefers-color-scheme: dark) {
   .hero img { box-shadow: 0 0 0 1px var(--separator); }
 }
+/* アプリ名「Xscrap」のロゴ書体(Gloock、SIL OFL 1.1。fonts/OFL.txt)。「Xscrap」の6文字だけのサブセット */
+@font-face {
+  font-family: "Gloock";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/gloock-xscrap.woff2") format("woff2");
+  unicode-range: U+58, U+61, U+63, U+70, U+72-73;
+}
+nav .home, .hero h1 { font-family: "Gloock", Georgia, serif; font-weight: 400; }
+nav .home { font-size: 18px; }
