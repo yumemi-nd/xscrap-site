@@ -18,16 +18,26 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: December 6, 2026</p>
+<p class="updated">Last updated: December 13, 2026</p>
 
-<p>This page explains how Xscrap (“the app”), an app for iPhone and iPad, handles your information.</p>
+<p>This page explains how Xscrap (“the app”), an app for iPhone, iPad, and Mac, handles your information.</p>
 
 <div class="box">
-  <p><strong>In short</strong>: The developer does not collect any of your information. Saved articles are stored only on your device. Article text is sent to Anthropic (Claude) or OpenAI only if you choose that translation provider and agree.</p>
+  <p><strong>In short</strong>: The developer does not collect information that identifies you. Saved articles are stored on your device (and in your own iCloud, if you turn on iCloud sync with Xscrap Extra). When you read new articles, your search terms and related information are sent to the developer’s relay server. Article text is sent to Anthropic (Claude) or OpenAI only if you choose that translation provider and agree.</p>
 </div>
 
-<h2>1. Information the developer collects</h2>
-<p>None. The app has no account sign-up, no ads, and no analytics or crash-reporting tools. The developer runs no servers, and none of your information is sent to the developer.</p>
+<h2>1. Information the developer handles</h2>
+<p>The app has no account sign-up, no ads, and no analytics or crash-reporting tools.</p>
+<p>For the New tab, the developer runs a relay server (on Cloudflare Workers). The relay server handles the following:</p>
+<ul>
+  <li><strong>Search terms for new articles</strong>: terms you entered, or terms picked on your device from your saved articles. The titles and text of saved articles are not sent.</li>
+  <li><strong>Your Xscrap Extra purchase record</strong>: signed transaction information issued by the App Store (transaction number, product, expiration, and similar). It does not include your name, email address, or Apple ID.</li>
+  <li><strong>Usage counts</strong>: for each transaction number, the number of loads that day and the number of articles loaded that month.</li>
+  <li><strong>Connection information</strong>: such as the IP address Cloudflare receives when you connect.</li>
+</ul>
+<p>This information is used only to verify purchases, enforce usage limits, and load articles from X. Search results are cached for a while per search term and returned to other people who search for the same term (they are not linked to who searched). The logs the developer writes include search terms and counts, but not transaction numbers. Logs kept by Cloudflare may include connection information. Logs are deleted when Cloudflare’s retention period ends.</p>
+<p>Free themes are loaded without sending your purchase record.</p>
+<p>If you contact us by email, your email address and message are used only to reply.</p>
 
 <h2>2. Information stored on your device</h2>
 <p>The app stores the following on your device:</p>
@@ -37,8 +47,12 @@
   <li>Translations of articles</li>
   <li>App settings</li>
   <li>Your API key, if you use an external translation provider (stored in the device Keychain)</li>
+  <li>New articles, and your search term and language settings for them</li>
 </ul>
 <p>None of this is sent to the developer. It is removed when you delete the app, but it may be included in your device backups (such as iCloud Backup).</p>
+
+<h3>iCloud sync (Xscrap Extra)</h3>
+<p>If you turn on iCloud sync with Xscrap Extra, your saved articles (details, text, and translations) are stored in your own iCloud (Apple’s CloudKit) and synced to devices signed in with the same Apple ID. The developer cannot see them. Apple’s Privacy Policy applies to iCloud.</p>
 
 <h2>3. Network connections the app makes</h2>
 
@@ -56,11 +70,17 @@
 </ul>
 <p>The text is sent directly from the app to the provider using the API key you entered. It does not pass through any developer server. How the provider handles it is governed by that provider’s terms and privacy policy.</p>
 
+<h3>New articles (relay server)</h3>
+<p>When you read new articles, the information in “1. Information the developer handles” is sent to the relay server. The relay server checks your purchase record with Apple (App Store Server API), searches X’s API with your search terms, and returns the articles. Cover images and author icons are loaded from X’s servers when they are displayed.</p>
+
+<h3>Purchases</h3>
+<p>Xscrap Extra is purchased and restored through the App Store. Payment information is handled by Apple and never reaches the developer.</p>
+
 <h3>Other connections</h3>
 <p>None.</p>
 
 <h2>4. Sharing with third parties</h2>
-<p>The developer holds none of your information, so it is never shared with third parties.</p>
+<p>The developer does not share your information with third parties, except as required by law. The relay server runs on Cloudflare, Inc.’s platform and, for the New tab, sends search terms to X Corp. and purchase records to Apple.</p>
 
 <h2>5. Changes to this policy</h2>
 <p>This policy may change, for example when the app’s features change. Changes will be posted on this page with a new “Last updated” date.</p>
