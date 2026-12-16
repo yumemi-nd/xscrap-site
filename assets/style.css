@@ -76,3 +76,8 @@ footer p { margin: 4px 0; }
 }
 nav .home, .hero h1 { font-family: "Gloock", Georgia, serif; font-weight: 400; }
 nav .home { font-size: 18px; }
+/* 機能の一覧: 見出しの語と1行の説明 */
+.features { list-style: none; padding-left: 0; }
+.features li { margin: 12px 0; }
+.features strong { display: block; }
+.price { font-size: 20px; font-weight: 600; }
