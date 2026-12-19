@@ -81,3 +81,6 @@ nav .home { font-size: 18px; }
 .features li { margin: 12px 0; }
 .features strong { display: block; }
 .price { font-size: 20px; font-weight: 600; }
+/* Xscrap Extra の見出しに、アプリと同じ Extra の印(ライト/ダーク)を添える */
+.extra-title { display: flex; align-items: center; gap: 8px; }
+.extra-title img { width: 1.4em; height: auto; display: block; }
