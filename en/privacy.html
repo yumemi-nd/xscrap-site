@@ -18,16 +18,16 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: December 13, 2026</p>
+<p class="updated">Last updated: December 26, 2026</p>
 
 <p>This page explains how Xscrap (“the app”), an app for iPhone, iPad, and Mac, handles your information.</p>
 
 <div class="box">
-  <p><strong>In short</strong>: The developer does not collect information that identifies you. Saved articles are stored on your device (and in your own iCloud, if you turn on iCloud sync with Xscrap Extra). When you read new articles, your search terms and related information are sent to the developer’s relay server. Article text is sent to Anthropic (Claude) or OpenAI only if you choose that translation provider and agree.</p>
+  <p><strong>In short</strong>: The developer does not collect information that identifies you. Saved articles are stored on your device (and in your own iCloud, if you turn on iCloud sync with Xscrap Extra). When you read new articles, your search terms and related information are sent to the developer’s relay server. Anonymous usage data is sent to an analytics service (TelemetryDeck) to help improve the app; you can turn this off in Settings. Article text is sent to Anthropic (Claude) or OpenAI only if you choose that translation provider and agree.</p>
 </div>
 
 <h2>1. Information the developer handles</h2>
-<p>The app has no account sign-up, no ads, and no analytics or crash-reporting tools.</p>
+<p>The app has no account sign-up, no ads, and no crash-reporting tools. It collects anonymous usage data to help improve the app (see “Usage data” in section 3).</p>
 <p>For the New tab, the developer runs a relay server (on Cloudflare Workers). The relay server handles the following:</p>
 <ul>
   <li><strong>Search terms for new articles</strong>: terms you entered, or terms picked on your device from your saved articles. The titles and text of saved articles are not sent.</li>
@@ -76,11 +76,22 @@
 <h3>Purchases</h3>
 <p>Xscrap Extra is purchased and restored through the App Store. Payment information is handled by Apple and never reaches the developer.</p>
 
+<h3>Usage data (TelemetryDeck)</h3>
+<p>To understand how the app is used and improve it, the app sends the following to the analytics service of TelemetryDeck GmbH (Germany):</p>
+<ul>
+  <li><strong>Types of actions</strong>: saving, opening, finishing, or exporting an article; whether an article loaded (and, if not, the type of reason); searching new articles; opening the purchase screen; and the result of a purchase</li>
+  <li><strong>How often and when the app is used</strong>: such as the number of days and sessions, and session length</li>
+  <li><strong>Device and app information</strong>: such as device model, OS and app versions, language, region setting, and time zone</li>
+  <li><strong>An anonymous identifier</strong>: a value used to group activity from the same device. It is hashed, so it cannot be turned back into the original value, before it is sent.</li>
+</ul>
+<p>Article URLs, titles, text, and author names, your search terms, your name, and your email address are not sent. The data is not used for ads or to track you across other apps or websites.</p>
+<p>To stop sending this data, turn off “Share Usage Data” in the app’s Settings. For how TelemetryDeck handles it, see the <a href="https://telemetrydeck.com/privacy/">TelemetryDeck Privacy Policy</a>.</p>
+
 <h3>Other connections</h3>
 <p>None.</p>
 
 <h2>4. Sharing with third parties</h2>
-<p>The developer does not share your information with third parties, except as required by law. The relay server runs on Cloudflare, Inc.’s platform and, for the New tab, sends search terms to X Corp. and purchase records to Apple.</p>
+<p>The developer does not share your information with third parties, except as required by law. The relay server runs on Cloudflare, Inc.’s platform and, for the New tab, sends search terms to X Corp. and purchase records to Apple. Usage data is sent to TelemetryDeck GmbH for analytics.</p>
 
 <h2>5. Changes to this policy</h2>
 <p>This policy may change, for example when the app’s features change. Changes will be posted on this page with a new “Last updated” date.</p>
