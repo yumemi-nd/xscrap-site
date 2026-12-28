@@ -65,14 +65,14 @@ footer p { margin: 4px 0; }
 @media (prefers-color-scheme: dark) {
   .hero img { box-shadow: 0 0 0 1px var(--separator); }
 }
-/* アプリ名「Xscrap」のロゴ書体(Gloock、SIL OFL 1.1。fonts/OFL.txt)。「Xscrap」の6文字だけのサブセット */
+/* アプリ名「Erticle」のロゴ書体(Gloock、SIL OFL 1.1。fonts/OFL.txt)。「Erticle」の7文字だけのサブセット */
 @font-face {
   font-family: "Gloock";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("fonts/gloock-xscrap.woff2") format("woff2");
-  unicode-range: U+58, U+61, U+63, U+70, U+72-73;
+  src: url("fonts/gloock-erticle.woff2") format("woff2");
+  unicode-range: U+45, U+63, U+65, U+69, U+6C, U+72, U+74;
 }
 nav .home, .hero h1 { font-family: "Gloock", Georgia, serif; font-weight: 400; }
 nav .home { font-size: 18px; }
@@ -81,6 +81,6 @@ nav .home { font-size: 18px; }
 .features li { margin: 12px 0; }
 .features strong { display: block; }
 .price { font-size: 20px; font-weight: 600; }
-/* Xscrap Extra の見出しに、アプリと同じ Extra の印(ライト/ダーク)を添える */
+/* Erticle Extra・XL の見出しに、アプリと同じ Extra の印(ライト/ダーク)を添える */
 .extra-title { display: flex; align-items: center; gap: 8px; }
 .extra-title img { width: 1.4em; height: auto; display: block; }
