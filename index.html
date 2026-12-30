@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erticle サポート</title>
 <meta name="description" content="Erticle は、Xの長文記事を保存して、翻訳して読み、Markdownでエクスポートできる個人用のリーダーです。">
+<link rel="stylesheet" href="assets/fonts/noto-sans-jp.css">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
@@ -19,80 +20,143 @@
   <a class="lang" href="en/" lang="en" aria-label="English">EN</a>
 </nav>
 
-<div class="hero">
+<header class="hero">
   <img src="assets/icon.png" alt="">
-  <h1>Erticle</h1>
-  <p>Xの記事を保存して、翻訳して読み、Markdownでエクスポートする。</p>
-</div>
+  <div class="hero-body">
+    <div class="title-row">
+      <h1>Erticle</h1>
+      <span class="reading">（イーティクル）</span>
+      <div class="badges">
+        <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>iOS アプリ</span>
+        <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg>macOS アプリ</span>
+      </div>
+    </div>
+    <p>Xの記事を保存して、翻訳して読み、Markdownでエクスポートする。</p>
+  </div>
+</header>
 
+<main>
+<section>
 <h2>できること</h2>
-<ul class="features">
-  <li><strong>記事を保存</strong>Xの「共有」(Mac では Safari などの共有)から Erticle を選ぶか、URLを貼って、Xの長文記事を保存します。</li>
-  <li><strong>翻訳して読む</strong>好きな言語に翻訳して読めます。既定では端末の中で翻訳します(Apple 翻訳)。</li>
-  <li><strong>Markdown でエクスポート</strong>原文・訳文・対訳を、コピー、共有、ファイルへの保存で取り出せます。</li>
-  <li><strong>テーマの新着</strong>ビジネス・テクノロジー・デザインなどのテーマごとに、いいねが20以上の新しい記事を、1日10件まで届けます。無料で読めるテーマは1日1つです。</li>
-  <li><strong>iPhone・iPad・Mac</strong>iPhone・iPad のほか、Mac でも使えます。</li>
-  <li><strong>登録不要</strong>アカウント登録は不要です。広告はありません。アプリの改善のため、匿名の利用状況を集めます(設定でオフにできます)。</li>
+<ul class="features grid">
+  <li class="item"><strong>記事を保存</strong>Xの「共有」から Erticle に共有するか、URLを貼り付けてXの記事をアプリに保存します。</li>
+  <li class="item"><strong>翻訳して読む</strong>好きな言語に翻訳して読めます。Apple 翻訳の他に、OpenAIやClaudeのモデルで翻訳できます（APIキーが必要です）。</li>
+  <li class="item"><strong>Markdown でエクスポート</strong>原文・訳文・対訳を、コピー、共有、ファイルへの保存で取り出せます。</li>
+  <li class="item"><strong>テーマの新着</strong>テーマごとに毎日新しい記事が届きます。無料で読めるテーマは1日1つです。
+    <ul class="themes">
+      <li>ピックアップ</li>
+      <li>テクノロジー</li>
+      <li>ビジネス</li>
+      <li>デザイン</li>
+    </ul>
+  </li>
+  <li class="item"><strong>iPhone・iPad・Macで使える</strong>iPhone・iPad のほか、Mac でも使えます。</li>
+  <li class="item"><strong>登録不要</strong>アカウント登録は不要です。広告はありません。アプリの改善のため、匿名の利用状況を集めます（設定でオフにできます）。</li>
 </ul>
+</section>
 
-<h2 class="extra-title"><picture><source srcset="assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/extra.png" alt="" width="60" height="61"></picture>Erticle Extra</h2>
-<p>Xの新着記事をもっと読みたい方のための有料プランです。</p>
-<ul class="features">
-  <li><strong>すべてのテーマを読む</strong>1日1つに限らず、すべてのテーマの新着を読めます。</li>
-  <li><strong>iCloud 同期</strong>保存した記事を、iCloud で iPhone・iPad・Mac の間で同期します。</li>
-  <li><strong>記事の言語を選ぶ</strong>日本語・英語など、読みたい言語の記事だけを表示します。</li>
-</ul>
-<div class="box">
-  <p class="price">月額 300円</p>
-  <p>はじめの1週間は無料です。無料期間中に解約すれば、料金はかかりません。</p>
-  <p>年額のプランはありません。App Store の設定から、いつでも解約できます。</p>
+<section>
+<h2>有料プラン</h2>
+<div class="plans">
+  <article class="item plan">
+    <div class="plan-media"><picture><source srcset="assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/extra.png" alt="" width="60" height="61"></picture></div>
+    <div class="plan-body">
+      <div class="plan-head">
+        <h3>Erticle Extra</h3>
+        <p class="price">月額 300円</p>
+        <p>Xの新着記事をもっと読みたい方のための有料プランです。</p>
+      </div>
+      <ul class="features">
+        <li><strong>すべてのテーマを読む</strong>1日1つに限らず、すべてのテーマの新着を読めます。</li>
+        <li><strong>iCloud 同期</strong>保存した記事を、iCloud で iPhone・iPad・Mac の間で同期します。</li>
+        <li><strong>記事の言語を選ぶ</strong>日本語・英語など、読みたい言語の記事だけを表示します。</li>
+      </ul>
+    </div>
+  </article>
+  <article class="item plan">
+    <div class="plan-media"><picture><source srcset="assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/extra.png" alt="" width="60" height="61"></picture></div>
+    <div class="plan-body">
+      <div class="plan-head">
+        <h3>Erticle XL</h3>
+        <p class="price">月額 1,000円</p>
+        <p>Xの記事を探索したい方のための有料プランです。Erticle Extra の機能もすべて使えます。</p>
+      </div>
+      <ul class="features">
+        <li><strong>Xの記事をキーワード検索</strong>テーマ以外にも、好きなキーワードでXの新しい記事を探せます。1か月に300件まで読み込めます。</li>
+      </ul>
+    </div>
+  </article>
 </div>
-
-<h2 class="extra-title"><picture><source srcset="assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/extra.png" alt="" width="60" height="61"></picture>Erticle XL</h2>
-<p>Xの記事を自分の言葉で探したい方のための有料プランです。Erticle Extra の機能もすべて使えます。</p>
-<ul class="features">
-  <li><strong>Xの記事をキーワード検索</strong>好きな言葉で、Xの新しい記事を探せます。1か月に300件まで読めます。</li>
+<ul class="plan-notes">
+  <li>はじめの1週間は無料です。無料期間中に解約すれば、料金はかかりません。</li>
+  <li>年額のプランはありません。App Store の設定から、いつでも解約できます。</li>
 </ul>
-<div class="box">
-  <p class="price">月額 1,000円</p>
-  <p>無料期間と年額のプランはありません。App Store の設定から、いつでも解約できます。</p>
-</div>
+</section>
 
+<section>
 <h2>よくある質問</h2>
+<div class="item faq">
+  <details>
+    <summary><h3>共有のメニューに Erticle が出ません</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>共有のメニューの、アプリの並びの右端にある「その他」をタップして、Erticle をオンにしてください。アプリの設定の「使い方」にも手順があります。</p>
+      <p>Mac では、共有のメニューの「機能拡張を編集…」を選ぶか、「システム設定」→「一般」→「ログイン項目と機能拡張」→「共有」で、Erticle をオンにしてください。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>保存できない URL があります</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>保存できるのは、Xの長文の記事です。通常の投稿やスレッドは保存できません(記事ではない旨が表示されます)。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>記事が「読み込めませんでした」になります</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>ログインしないと読めない記事があります。読み込めなかった記事を開いて「Xにログインして再読み込み」をタップし、表示される x.com の画面でログインしてください。パスワードは x.com の画面に入力するもので、Erticle は扱いません。</p>
+      <p>記事が削除された場合や、通信できない場合も読み込めません。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>翻訳の文章は、どこかに送られますか?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>既定の Apple 翻訳は、端末の中で処理されます。設定で Claude(Anthropic)または OpenAI を選んで同意したときだけ、記事のタイトルと本文が、ご自身の API キーでその事業者に送信されます。開発者には送られません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>保存した記事は、どこに保存されますか?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>お使いの端末の中です。アプリを削除すると消えます。Erticle Extra または Erticle XL で iCloud 同期をオンにすると、ご自身の iCloud にも保存され、ほかの端末と同期します。開発者には送られません。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>Erticle Extra・Erticle XL を解約するには?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>iPhone の「設定」で、いちばん上の自分の名前 →「サブスクリプション」→「Erticle Extra」または「Erticle XL」から解約できます。Mac では、App Store アプリの左下の自分の名前 →「アカウント設定」→「サブスクリプション」の「管理」から解約できます。解約しても、支払い済みの期間の終わりまでは使えます。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>返金してほしい</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>App Store での購入の返金は、Apple が受け付けます。<a href="https://reportaproblem.apple.com/">問題を報告する</a>のページからお申し込みください。</p>
+    </div>
+  </details>
+</div>
+</section>
 
-<h3>共有のメニューに Erticle が出ません</h3>
-<p>共有のメニューの、アプリの並びの右端にある「その他」をタップして、Erticle をオンにしてください。アプリの設定の「使い方」にも手順があります。</p>
-<p>Mac では、共有のメニューの「機能拡張を編集…」を選ぶか、「システム設定」→「一般」→「ログイン項目と機能拡張」→「共有」で、Erticle をオンにしてください。</p>
-
-<h3>保存できない URL があります</h3>
-<p>保存できるのは、Xの長文の記事です。通常の投稿やスレッドは保存できません(記事ではない旨が表示されます)。</p>
-
-<h3>記事が「読み込めませんでした」になります</h3>
-<p>ログインしないと読めない記事があります。読み込めなかった記事を開いて「Xにログインして再読み込み」をタップし、表示される x.com の画面でログインしてください。パスワードは x.com の画面に入力するもので、Erticle は扱いません。</p>
-<p>記事が削除された場合や、通信できない場合も読み込めません。</p>
-
-<h3>翻訳の文章は、どこかに送られますか?</h3>
-<p>既定の Apple 翻訳は、端末の中で処理されます。設定で Claude(Anthropic)または OpenAI を選んで同意したときだけ、記事のタイトルと本文が、ご自身の API キーでその事業者に送信されます。開発者には送られません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
-
-<h3>保存した記事は、どこに保存されますか?</h3>
-<p>お使いの端末の中です。アプリを削除すると消えます。Erticle Extra または Erticle XL で iCloud 同期をオンにすると、ご自身の iCloud にも保存され、ほかの端末と同期します。開発者には送られません。</p>
-
-<h3>Erticle Extra・Erticle XL を解約するには?</h3>
-<p>iPhone の「設定」で、いちばん上の自分の名前 →「サブスクリプション」→「Erticle Extra」または「Erticle XL」から解約できます。Mac では、App Store アプリの左下の自分の名前 →「アカウント設定」→「サブスクリプション」の「管理」から解約できます。解約しても、支払い済みの期間の終わりまでは使えます。</p>
-
-<h3>返金してほしい</h3>
-<p>App Store での購入の返金は、Apple が受け付けます。<a href="https://reportaproblem.apple.com/">問題を報告する</a>のページからお申し込みください。</p>
-
+<section>
 <h2>お問い合わせ</h2>
-<div class="box">
+<div class="item contact">
   <p>不具合やご意見は、メールでお送りください。</p>
   <p><a href="mailto:support@narawadesign.jp">support@narawadesign.jp</a></p>
+  <p>お使いの機種、OS(iOS・macOS)のバージョン、起きたことを書いていただけると助かります。個人での開発のため、返信にお時間をいただくことがあります。</p>
 </div>
-<p>お使いの機種、OS(iOS・macOS)のバージョン、起きたことを書いていただけると助かります。個人での開発のため、返信にお時間をいただくことがあります。</p>
+</section>
+</main>
 
 <footer>
   <p>Erticle は、X Corp.とは関係のない、独立したアプリです。「X」は X Corp. の商標です。</p>
   <p>保存した記事の著作権は、各著者に帰属します。</p>
+  <p class="copyright">© 2026 <a href="https://narawadesign.jp/">NARAWA Design</a></p>
 </footer>
 </div>
 </body>

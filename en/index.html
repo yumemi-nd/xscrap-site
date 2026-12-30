@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erticle Support</title>
 <meta name="description" content="Erticle is a personal reader that saves long-form X articles, translates them, and exports them as Markdown.">
+<link rel="stylesheet" href="../assets/fonts/noto-sans-jp.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/icon.png">
 <link rel="apple-touch-icon" href="../assets/icon.png">
@@ -19,80 +20,142 @@
   <a class="lang" href="../" lang="ja">日本語</a>
 </nav>
 
-<div class="hero">
+<header class="hero">
   <img src="../assets/icon.png" alt="">
-  <h1>Erticle</h1>
-  <p>Save X articles, read them translated, and export them as Markdown.</p>
-</div>
+  <div class="hero-body">
+    <div class="title-row">
+      <h1>Erticle</h1>
+      <div class="badges">
+        <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>iOS app</span>
+        <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg>macOS app</span>
+      </div>
+    </div>
+    <p>Save X articles, read them translated, and export them as Markdown.</p>
+  </div>
+</header>
 
+<main>
+<section>
 <h2>What it does</h2>
-<ul class="features">
-  <li><strong>Save articles</strong>Save long-form X articles from the Share sheet in X (on Mac, from Safari and other apps), or by pasting the URL.</li>
-  <li><strong>Read translated</strong>Read articles in the language you choose. By default, translation runs on your device (Apple Translation).</li>
-  <li><strong>Export as Markdown</strong>Copy, share, or save the original, the translation, or both side by side.</li>
-  <li><strong>New articles by theme</strong>For each theme, such as business, technology, and design, get up to 10 new articles a day with 20 or more likes. On the free plan you can read one theme per day.</li>
-  <li><strong>iPhone, iPad, and Mac</strong>Use Erticle on iPhone and iPad, and on Mac too.</li>
-  <li><strong>No sign-up</strong>No account needed, and no ads. Anonymous usage data helps improve the app (you can turn it off in Settings).</li>
+<ul class="features grid">
+  <li class="item"><strong>Save articles</strong>Save X articles to the app by sharing them to Erticle from Share in X, or by pasting the URL.</li>
+  <li class="item"><strong>Read translated</strong>Read articles in the language you choose. Besides Apple Translation, you can translate with OpenAI or Claude models (API key required).</li>
+  <li class="item"><strong>Export as Markdown</strong>Copy, share, or save the original, the translation, or both side by side.</li>
+  <li class="item"><strong>New articles by theme</strong>Get new articles every day for each theme. On the free plan you can read one theme per day.
+    <ul class="themes">
+      <li>Picks</li>
+      <li>Technology</li>
+      <li>Business</li>
+      <li>Design</li>
+    </ul>
+  </li>
+  <li class="item"><strong>Works on iPhone, iPad, and Mac</strong>Use Erticle on iPhone and iPad, and on Mac too.</li>
+  <li class="item"><strong>No sign-up</strong>No account needed, and no ads. Anonymous usage data helps improve the app (you can turn it off in Settings).</li>
 </ul>
+</section>
 
-<h2 class="extra-title"><picture><source srcset="../assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/extra.png" alt="" width="60" height="61"></picture>Erticle Extra</h2>
-<p>A paid plan for reading more new articles from X.</p>
-<ul class="features">
-  <li><strong>Read every theme</strong>Read new articles for all themes, not just one per day.</li>
-  <li><strong>iCloud sync</strong>Sync your saved articles across iPhone, iPad, and Mac with iCloud.</li>
-  <li><strong>Choose article languages</strong>Show only articles in the languages you read.</li>
-</ul>
-<div class="box">
-  <p class="price">¥300 per month</p>
-  <p>The first week is free. Cancel during the free week and you won’t be charged.</p>
-  <p>There is no yearly plan. You can cancel anytime in your App Store settings.</p>
+<section>
+<h2>Paid plans</h2>
+<div class="plans">
+  <article class="item plan">
+    <div class="plan-media"><picture><source srcset="../assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/extra.png" alt="" width="60" height="61"></picture></div>
+    <div class="plan-body">
+      <div class="plan-head">
+        <h3>Erticle Extra</h3>
+        <p class="price">¥300 per month</p>
+        <p>A paid plan for reading more new articles from X.</p>
+      </div>
+      <ul class="features">
+        <li><strong>Read every theme</strong>Read new articles for all themes, not just one per day.</li>
+        <li><strong>iCloud sync</strong>Sync your saved articles across iPhone, iPad, and Mac with iCloud.</li>
+        <li><strong>Choose article languages</strong>Show only articles in the languages you read.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="item plan">
+    <div class="plan-media"><picture><source srcset="../assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/extra.png" alt="" width="60" height="61"></picture></div>
+    <div class="plan-body">
+      <div class="plan-head">
+        <h3>Erticle XL</h3>
+        <p class="price">¥1,000 per month</p>
+        <p>A paid plan for exploring X articles. It includes everything in Erticle Extra.</p>
+      </div>
+      <ul class="features">
+        <li><strong>Search X articles by keyword</strong>Go beyond themes and find new X articles with any keyword you like. You can load up to 300 articles a month.</li>
+      </ul>
+    </div>
+  </article>
 </div>
-
-<h2 class="extra-title"><picture><source srcset="../assets/extra-dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/extra.png" alt="" width="60" height="61"></picture>Erticle XL</h2>
-<p>A paid plan for finding X articles in your own words. It includes everything in Erticle Extra.</p>
-<ul class="features">
-  <li><strong>Search X articles by keyword</strong>Find new X articles about anything you like, up to 300 articles a month.</li>
+<ul class="plan-notes">
+  <li>The first week is free. Cancel during the free week and you won’t be charged.</li>
+  <li>There is no yearly plan. You can cancel anytime in your App Store settings.</li>
 </ul>
-<div class="box">
-  <p class="price">¥1,000 per month</p>
-  <p>There is no free trial or yearly plan. You can cancel anytime in your App Store settings.</p>
-</div>
+</section>
 
+<section>
 <h2>FAQ</h2>
+<div class="item faq">
+  <details>
+    <summary><h3>Erticle doesn’t appear in the Share sheet</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>In the Share sheet, scroll the row of apps to the end, tap “More”, and turn on Erticle. You can also find the steps in the app under Settings &gt; How to Use.</p>
+      <p>On Mac, choose “Edit Extensions…” in the Share menu, or go to System Settings &gt; General &gt; Login Items &amp; Extensions &gt; Sharing, and turn on Erticle.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>Some URLs can’t be saved</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Erticle saves long-form X articles. Regular posts and threads can’t be saved; the app tells you when a URL isn’t an article.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>An article shows “Couldn’t load”</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Some articles can only be read when logged in to X. Open the article that failed, tap “Log In to X and Reload”, and log in on the x.com page that appears. Your password is entered on x.com; Erticle never handles it.</p>
+      <p>An article also can’t be loaded if it was deleted or if you are offline.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>Is article text sent anywhere for translation?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Apple Translation, the default, runs on your device. Only if you choose Claude (Anthropic) or OpenAI in Settings and agree, the article’s title and body are sent to that provider using your own API key. Nothing is sent to the developer. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>Where are saved articles stored?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>On your device. They are removed when you delete the app. With Erticle Extra or Erticle XL and iCloud sync turned on, they are also stored in your own iCloud and synced to your other devices. Nothing is sent to the developer.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>How do I cancel Erticle Extra or Erticle XL?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Open Settings on your iPhone, tap your name at the top, then Subscriptions, then Erticle Extra or Erticle XL. On Mac, open the App Store app, click your name at the bottom left, then Account Settings, and click Manage next to Subscriptions. You can keep using it until the end of the period you paid for.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>I’d like a refund</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Refunds for App Store purchases are handled by Apple. Request one on <a href="https://reportaproblem.apple.com/">Report a Problem</a>.</p>
+    </div>
+  </details>
+</div>
+</section>
 
-<h3>Erticle doesn’t appear in the Share sheet</h3>
-<p>In the Share sheet, scroll the row of apps to the end, tap “More”, and turn on Erticle. You can also find the steps in the app under Settings &gt; How to Use.</p>
-<p>On Mac, choose “Edit Extensions…” in the Share menu, or go to System Settings &gt; General &gt; Login Items &amp; Extensions &gt; Sharing, and turn on Erticle.</p>
-
-<h3>Some URLs can’t be saved</h3>
-<p>Erticle saves long-form X articles. Regular posts and threads can’t be saved; the app tells you when a URL isn’t an article.</p>
-
-<h3>An article shows “Couldn’t load”</h3>
-<p>Some articles can only be read when logged in to X. Open the article that failed, tap “Log In to X and Reload”, and log in on the x.com page that appears. Your password is entered on x.com; Erticle never handles it.</p>
-<p>An article also can’t be loaded if it was deleted or if you are offline.</p>
-
-<h3>Is article text sent anywhere for translation?</h3>
-<p>Apple Translation, the default, runs on your device. Only if you choose Claude (Anthropic) or OpenAI in Settings and agree, the article’s title and body are sent to that provider using your own API key. Nothing is sent to the developer. See the <a href="privacy.html">Privacy Policy</a>.</p>
-
-<h3>Where are saved articles stored?</h3>
-<p>On your device. They are removed when you delete the app. With Erticle Extra or Erticle XL and iCloud sync turned on, they are also stored in your own iCloud and synced to your other devices. Nothing is sent to the developer.</p>
-
-<h3>How do I cancel Erticle Extra or Erticle XL?</h3>
-<p>Open Settings on your iPhone, tap your name at the top, then Subscriptions, then Erticle Extra or Erticle XL. On Mac, open the App Store app, click your name at the bottom left, then Account Settings, and click Manage next to Subscriptions. You can keep using it until the end of the period you paid for.</p>
-
-<h3>I’d like a refund</h3>
-<p>Refunds for App Store purchases are handled by Apple. Request one on <a href="https://reportaproblem.apple.com/">Report a Problem</a>.</p>
-
+<section>
 <h2>Contact</h2>
-<div class="box">
+<div class="item contact">
   <p>For bug reports and feedback, please email:</p>
   <p><a href="mailto:support@narawadesign.jp">support@narawadesign.jp</a></p>
+  <p>It helps to include your device model, OS version (iOS or macOS), and what happened. Erticle is made by an individual developer, so replies may take some time.</p>
 </div>
-<p>It helps to include your device model, OS version (iOS or macOS), and what happened. Erticle is made by an individual developer, so replies may take some time.</p>
+</section>
+</main>
 
 <footer>
   <p>Erticle is an independent app and is not affiliated with X Corp. “X” is a trademark of X Corp.</p>
   <p>Copyright of saved articles belongs to their authors.</p>
+  <p class="copyright">© 2026 <a href="https://narawadesign.jp/">NARAWA Design</a></p>
 </footer>
 </div>
 </body>
