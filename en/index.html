@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erticle Support</title>
-<meta name="description" content="Erticle is a personal reader that saves long-form X articles, translates them, and exports them as Markdown.">
+<meta name="description" content="Erticle is a personal reader that saves X articles so you can read them translated, listen to them, and export them as Markdown.">
 <link rel="stylesheet" href="../assets/fonts/noto-sans-jp.css">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="icon" href="../assets/icon.png">
@@ -30,9 +30,11 @@
         <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg>macOS app</span>
       </div>
     </div>
-    <p>Save X articles, read them translated, and export them as Markdown.</p>
+    <p>Save X articles, translate them, and read or listen.</p>
   </div>
 </header>
+
+<img class="screens" src="../assets/screens.webp" alt="Erticle on Mac and iPhone: the New Arrivals list, an article shown side by side with its translation, and Home Screen widgets" width="1920" height="1082">
 
 <main>
 <section>
@@ -40,6 +42,10 @@
 <ul class="features grid">
   <li class="item"><strong>Save articles</strong>Save X articles to the app by sharing them to Erticle from Share in X, or by pasting the URL.</li>
   <li class="item"><strong>Read translated</strong>Read articles in the language you choose. Besides Apple Translation, you can translate with OpenAI or Claude models (API key required).</li>
+  <li class="item"><strong>Listen to articles</strong>Read Aloud plays any article, even with the screen off. Choose the voice and speed in Settings.</li>
+  <li class="item"><strong>Organize with collections</strong>Sort your bookmarked articles into collections.</li>
+  <li class="item"><strong>See summaries in lists</strong>On devices that support Apple Intelligence, lists can show a summary of each article, created on your device.</li>
+  <li class="item"><strong>Widgets</strong>See new articles or play your saved ones from the Home Screen on iPhone and iPad (paid plans).</li>
   <li class="item"><strong>Export as Markdown</strong>Copy, share, or save the original, the translation, or both side by side.</li>
   <li class="item"><strong>New articles by theme</strong>Get new articles every day for each theme. On the free plan you can read one theme per day.
     <ul class="themes">
@@ -52,6 +58,7 @@
   <li class="item"><strong>Works on iPhone, iPad, and Mac</strong>Use Erticle on iPhone and iPad, and on Mac too.</li>
   <li class="item"><strong>No sign-up</strong>No account needed, and no ads. Anonymous usage data helps improve the app (you can turn it off in Settings).</li>
 </ul>
+<p class="note">Read Aloud, collections, summaries, and widgets are available in version 2.0.2 and later.</p>
 </section>
 
 <section>
@@ -67,6 +74,8 @@
       </div>
       <ul class="features">
         <li><strong>Read every theme</strong>Read new articles for all themes, not just one per day.</li>
+        <li><strong>Play collections back to back</strong>Listen to the articles in a collection one after another.</li>
+        <li><strong>Widgets</strong>See new articles or play your saved ones from the Home Screen on iPhone and iPad.</li>
         <li><strong>iCloud sync</strong>Sync your saved articles across iPhone, iPad, and Mac with iCloud.</li>
         <li><strong>Choose article languages</strong>Show only articles in the languages you read.</li>
       </ul>
@@ -82,6 +91,7 @@
       </div>
       <ul class="features">
         <li><strong>Search X articles by keyword</strong>Go beyond themes and find new X articles with any keyword you like. You can load up to 300 articles a month.</li>
+        <li><strong>Shuffle</strong>Listen to a collection in random order.</li>
       </ul>
     </div>
   </article>
@@ -98,14 +108,15 @@
   <details>
     <summary><h3>Erticle doesn’t appear in the Share sheet</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <div class="faq-body">
-      <p>In the Share sheet, scroll the row of apps to the end, tap “More”, and turn on Erticle. You can also find the steps in the app under Settings &gt; How to Use.</p>
+      <p>In the Share sheet, scroll the row of apps to the end, tap “More”, and turn on Erticle.</p>
+      <p>On iPhone and iPad, you can also add Erticle to the lower part of the Share sheet: choose “Edit Actions…” and add Erticle.</p>
       <p>On Mac, choose “Edit Extensions…” in the Share menu, or go to System Settings &gt; General &gt; Login Items &amp; Extensions &gt; Sharing, and turn on Erticle.</p>
     </div>
   </details>
   <details>
     <summary><h3>Some URLs can’t be saved</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <div class="faq-body">
-      <p>Erticle saves long-form X articles. Regular posts and threads can’t be saved; the app tells you when a URL isn’t an article.</p>
+      <p>Erticle saves X articles. Regular posts and threads can’t be saved; the app tells you when a URL isn’t an article.</p>
     </div>
   </details>
   <details>
@@ -113,6 +124,18 @@
     <div class="faq-body">
       <p>Some articles can only be read when logged in to X. Open the article that failed, tap “Log In to X and Reload”, and log in on the x.com page that appears. Your password is entered on x.com; Erticle never handles it.</p>
       <p>An article also can’t be loaded if it was deleted or if you are offline.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>How do I change the Read Aloud voice or speed?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Go to Settings &gt; Read Aloud in the app. Voices you add in the spoken content options under Accessibility in your device settings also appear there.</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>How do I add a widget?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>Touch and hold an empty area of the Home Screen, tap Edit, then Add Widget, and choose Erticle. There are two widgets: “New Articles” and “Play Articles”. Widgets require Erticle Extra or Erticle XL.</p>
     </div>
   </details>
   <details>
