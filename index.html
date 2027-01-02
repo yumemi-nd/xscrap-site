@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erticle サポート</title>
-<meta name="description" content="Erticle は、Xの長文記事を保存して、翻訳して読み、Markdownでエクスポートできる個人用のリーダーです。">
+<meta name="description" content="Erticle は、Xの記事を保存して、翻訳して読んだり聞いたり、Markdownでエクスポートしたりできる個人用のリーダーです。">
 <link rel="stylesheet" href="assets/fonts/noto-sans-jp.css">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.png">
@@ -31,9 +31,11 @@
         <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg>macOS アプリ</span>
       </div>
     </div>
-    <p>Xの記事を保存して、翻訳して読み、Markdownでエクスポートする。</p>
+    <p>Xの記事を保存して、翻訳して、読んだり聞いたりする。</p>
   </div>
 </header>
+
+<img class="screens" src="assets/screens.webp" alt="Mac と iPhone の Erticle の画面。新着の一覧、対訳で開いた記事、ホーム画面のウィジェット" width="1920" height="1082">
 
 <main>
 <section>
@@ -41,6 +43,10 @@
 <ul class="features grid">
   <li class="item"><strong>記事を保存</strong>Xの「共有」から Erticle に共有するか、URLを貼り付けてXの記事をアプリに保存します。</li>
   <li class="item"><strong>翻訳して読む</strong>好きな言語に翻訳して読めます。Apple 翻訳の他に、OpenAIやClaudeのモデルで翻訳できます（APIキーが必要です）。</li>
+  <li class="item"><strong>記事を聞く</strong>読み上げで、記事を音声で聞けます。画面を消しても続きます。声と速さは設定で選べます。</li>
+  <li class="item"><strong>コレクションで整理</strong>ブックマークした記事を、コレクションに分類できます。</li>
+  <li class="item"><strong>要約を一覧で見る</strong>Apple Intelligence に対応した端末では、一覧に記事の要約を出せます。要約は端末の中で作ります。</li>
+  <li class="item"><strong>ウィジェット</strong>iPhone・iPad のホーム画面で、新着を見たり、保存した記事を再生したりできます（有料プランの機能です）。</li>
   <li class="item"><strong>Markdown でエクスポート</strong>原文・訳文・対訳を、コピー、共有、ファイルへの保存で取り出せます。</li>
   <li class="item"><strong>テーマの新着</strong>テーマごとに毎日新しい記事が届きます。無料で読めるテーマは1日1つです。
     <ul class="themes">
@@ -53,6 +59,7 @@
   <li class="item"><strong>iPhone・iPad・Macで使える</strong>iPhone・iPad のほか、Mac でも使えます。</li>
   <li class="item"><strong>登録不要</strong>アカウント登録は不要です。広告はありません。アプリの改善のため、匿名の利用状況を集めます（設定でオフにできます）。</li>
 </ul>
+<p class="note">読み上げ・コレクション・要約・ウィジェットは、バージョン 2.0.2 以降で使えます。</p>
 </section>
 
 <section>
@@ -68,6 +75,8 @@
       </div>
       <ul class="features">
         <li><strong>すべてのテーマを読む</strong>1日1つに限らず、すべてのテーマの新着を読めます。</li>
+        <li><strong>コレクションを続けて再生</strong>コレクションの記事を、続けて聞けます。</li>
+        <li><strong>ウィジェット</strong>iPhone・iPad のホーム画面で、新着の記事を見たり、保存した記事を再生したりできます。</li>
         <li><strong>iCloud 同期</strong>保存した記事を、iCloud で iPhone・iPad・Mac の間で同期します。</li>
         <li><strong>記事の言語を選ぶ</strong>日本語・英語など、読みたい言語の記事だけを表示します。</li>
       </ul>
@@ -83,6 +92,7 @@
       </div>
       <ul class="features">
         <li><strong>Xの記事をキーワード検索</strong>テーマ以外にも、好きなキーワードでXの新しい記事を探せます。1か月に300件まで読み込めます。</li>
+        <li><strong>シャッフル再生</strong>コレクションの記事を、順不同で聞けます。</li>
       </ul>
     </div>
   </article>
@@ -99,14 +109,15 @@
   <details>
     <summary><h3>共有のメニューに Erticle が出ません</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <div class="faq-body">
-      <p>共有のメニューの、アプリの並びの右端にある「その他」をタップして、Erticle をオンにしてください。アプリの設定の「使い方」にも手順があります。</p>
+      <p>共有のメニューの、アプリの並びの右端にある「その他」をタップして、Erticle をオンにしてください。</p>
+      <p>iPhone・iPad では、共有のメニューの下の段にも追加できます。「アクションを編集」を選んで、Erticle を追加してください。</p>
       <p>Mac では、共有のメニューの「機能拡張を編集…」を選ぶか、「システム設定」→「一般」→「ログイン項目と機能拡張」→「共有」で、Erticle をオンにしてください。</p>
     </div>
   </details>
   <details>
     <summary><h3>保存できない URL があります</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
     <div class="faq-body">
-      <p>保存できるのは、Xの長文の記事です。通常の投稿やスレッドは保存できません(記事ではない旨が表示されます)。</p>
+      <p>保存できるのは、Xの記事です。通常の投稿やスレッドは保存できません(記事ではない旨が表示されます)。</p>
     </div>
   </details>
   <details>
@@ -114,6 +125,18 @@
     <div class="faq-body">
       <p>ログインしないと読めない記事があります。読み込めなかった記事を開いて「Xにログインして再読み込み」をタップし、表示される x.com の画面でログインしてください。パスワードは x.com の画面に入力するもので、Erticle は扱いません。</p>
       <p>記事が削除された場合や、通信できない場合も読み込めません。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>読み上げの声や速さを変えるには?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>アプリの「設定」の「読み上げ」で変えられます。端末の設定の「アクセシビリティ」にある読み上げの項目で声を追加すると、アプリでも選べるようになります。</p>
+    </div>
+  </details>
+  <details>
+    <summary><h3>ウィジェットを置くには?</h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="faq-body">
+      <p>ホーム画面の何もないところを長押しして、「編集」→「ウィジェットを追加」から Erticle を選んでください。「新着の記事」と「記事を再生」の2種類があります。ウィジェットの利用には、Erticle Extra または Erticle XL が必要です。</p>
     </div>
   </details>
   <details>

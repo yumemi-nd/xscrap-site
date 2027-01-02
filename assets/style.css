@@ -101,6 +101,9 @@ nav .home {
 /* アプリ名の読みがな。全角かっこの余白があるので、名前との間隔を詰める */
 .reading { margin-left: -0.5rem; font-size: 0.75rem; color: var(--muted-foreground); }
 
+/* アプリの画面の画像 */
+.screens { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-md); }
+
 /* Badge */
 .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .badge {
@@ -118,6 +121,8 @@ nav .home {
 .features strong { display: block; color: var(--foreground); }
 .features .item strong { font-size: 1rem; letter-spacing: -0.025em; margin-bottom: 0.25rem; }
 .themes { margin-top: 0.25rem; padding-left: 1.4em; list-style: disc; }
+
+.note { color: var(--muted-foreground); }
 
 /* 有料プラン */
 .plans { display: flex; flex-direction: column; gap: 1rem; }
